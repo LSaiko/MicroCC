@@ -36,4 +36,4 @@ BBBC039 (200 U2OS Hoechst fields, 520x696)
 | Label noise (5–6% inter-labeller disagreement) | Reported as F1 ceiling |
 
 ## Verification
-No tests or CI in the repo (`TODO`); verification evidence is the benchmark harness and `eval_results.json`.
+Verification: `tests/test_synthetic.py` (10 synthetic-data tests, CPU) and `.github/workflows/tests.yml`; script-style checks in `bbbc039/test_*.py` need the real dataset. Model evidence is the benchmark harness and `eval_results.json`.

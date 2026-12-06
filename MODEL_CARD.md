@@ -29,7 +29,7 @@ Counting nuclei in similar fluorescence assays (single-channel, ~15–40 px nucl
 Clinical or diagnostic use; brightfield/H&E; very different magnifications or stains without re-validation.
 
 ## Limitations
-Single dataset, single cell line; ~5–6% label ambiguity sets an F1 ceiling; YOLO is the weaker out-of-domain choice; no CI.
+Single dataset, single cell line; ~5–6% label ambiguity sets an F1 ceiling; YOLO is the weaker out-of-domain choice.
 
 ## Risks (ISO 14971-style, informal)
 | Hazard | Control | Status |
@@ -38,4 +38,4 @@ Single dataset, single cell line; ~5–6% label ambiguity sets an F1 ceiling; YO
 | Count bias -5 over 3853 | Reported | Low |
 
 ## Verification evidence (IEC 62304 language)
-Benchmark harness outputs, `runs/*/eval_results.json`, REPORT.md. Automated tests: **TODO**.
+Benchmark harness outputs, `runs/*/eval_results.json`, REPORT.md. Code-path tests (`tests/`) and CI exist; they do not measure model accuracy.

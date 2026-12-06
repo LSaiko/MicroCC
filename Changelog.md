@@ -2,7 +2,10 @@
 
 Newest first; dates from git history (29 commits, 2026-09-07 to 2026-09-09).
 
-## Unreleased (branch `docs/claude-docs-and-model-cards`)
+## Unreleased (branch `ci/add-tests-and-ci`)
+- Tests: `tests/test_synthetic.py` (10 pytest tests, synthetic data, CPU; masks_to_yolo, count_head, build_dataset helpers) and GitHub Actions `tests.yml`. Existing `bbbc039/test_*.py` are script-style and need the real dataset; unchanged.
+
+## Docs (branch `docs/claude-docs-and-model-cards`)
 - Docs: add `CLAUDE.md`, `overview_architecture.md`, `MODEL_CARD.md`, this changelog.
 
 ## 2026-09-09
