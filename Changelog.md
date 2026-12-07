@@ -2,6 +2,9 @@
 
 Newest first; dates from git history (29 commits, 2026-09-07 to 2026-09-09).
 
+## 2026-12-06 (branch `docs/model-card-weights-and-bbbc039-licence`)
+- MODEL_CARD: recorded release weights tag v0.2.0 (asset `microcc-yolov8s-bbbc039-v0.2.0.pt`) and BBBC039 licence (CC0, verified at bbbc.broadinstitute.org/BBBC039 on 2026-12-06) with citation.
+
 ## Unreleased (branch `ci/add-tests-and-ci`)
 - Tests: `tests/test_synthetic.py` (10 pytest tests, synthetic data, CPU; masks_to_yolo, count_head, build_dataset helpers) and GitHub Actions `tests.yml`. Existing `bbbc039/test_*.py` are script-style and need the real dataset; unchanged.
 

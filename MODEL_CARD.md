@@ -5,11 +5,11 @@
 ## Details
 - **Model:** YOLOv8s (Ultralytics), single class `nucleus`, 1280 px, COCO-pretrained, evaluated at conf 0.4.
 - **Task:** nucleus detection for counting; count = number of boxes.
-- **Weights:** local `runs/` (release weights are referenced by `usage_example.ipynb`; exact release tag: **TODO**).
+- **Weights:** release tag **v0.2.0** (GitHub release asset `microcc-yolov8s-bbbc039-v0.2.0.pt`, https://github.com/LSaiko/MicroCC/releases/tag/v0.2.0; v0.1.0 is superseded). Local `runs/` weights are not versioned.
 - **Compared against:** RT-DETR-L, Faster R-CNN, RetinaNet, FCOS, Cellpose (zero-shot and fine-tuned), StarDist (REPORT.md).
 
 ## Data
-BBBC039: 200 fluorescence fields (U2OS, Hoechst), 520x696. Custom split 160/40 (seed 0); official BBBC039 split used for the 3-seed study. Ground-truth boxes derived from watershed instance masks, fragments < 25 px² dropped. Licence/attribution of BBBC039: **TODO** confirm in repo.
+BBBC039: 200 fluorescence fields (U2OS, Hoechst), 520x696. Custom split 160/40 (seed 0); official BBBC039 split used for the 3-seed study. Ground-truth boxes derived from watershed instance masks, fragments < 25 px² dropped. Licence: BBBC039 is **CC0** ("Copyright: CC0. To the extent possible under law, the various contributors of the imagesets have waived all copyright"; page also shows "Copyright @2021 Broad Institute"). Source: https://bbbc.broadinstitute.org/BBBC039, checked 2026-12-06. Recommended citation: Caicedo et al. 2018 (BBBC039v1) and Ljosa et al., Nature Methods, 2012.
 
 ## Results (40-image val split, from README)
 | Metric | Value |
